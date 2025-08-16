@@ -1,0 +1,27 @@
+.color1{
+    color: #2d394b;
+}
+
+li a {
+    color: #2d394b;
+}
+.tx{
+    text-align: center;
+}
+
+.bb:hover{
+ 
+    color: red;
+}
+.color2{
+    color:blue;
+};
+.color3{
+    color:rgb(255 1 79);
+};
+.color4{
+    color:black;
+};
+.hh{
+    border: red 2px ri ;
+}
